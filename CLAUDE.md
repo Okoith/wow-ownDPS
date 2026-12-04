@@ -1,6 +1,6 @@
 # CLAUDE.md – Arbeitsanweisung für OwnDPS
 
-Du baust das WoW-Addon **OwnDPS** (Retail 12.1.0, Interface `120100`) in diesem Repository. Die fachliche Beschreibung steht in `SPEC.md`. Lies sie vollständig, bevor du Code schreibst.
+Du baust das WoW-Addon **OwnDPS** (Retail 12.1.7, Interface `120107`) in diesem Repository. Die fachliche Beschreibung steht in `SPEC.md`. Lies sie vollständig, bevor du Code schreibst.
 
 ## Rollen
 

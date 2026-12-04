@@ -1,6 +1,6 @@
 # OwnDPS – Spezifikation v1.0
 
-Stand: 23.09.2026 · Zielversion WoW Retail 12.1.0 (Interface `120100`)
+Stand: 23.09.2026 · Zielversion WoW Retail 12.1.7 (Interface `120107`)
 
 ## 1. Ziel
 
